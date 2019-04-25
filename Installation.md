@@ -40,9 +40,9 @@ The projects only support building the solver interfaces to [IPOPT](https://gith
 
 While it is possible to build a link to a solver without having an AIMMS system available, an AIMMS system will be needed to use them.
 
-You can download AIMMS [here](http://www.aimms.com/downloads/aimms/download-aimms).
+You can download AIMMS [here](https://aimms.com/english/developers/downloads/download-aimms/).
 You should have a valid AIMMS license to be able to use AIMMS after installation.
-If you do not have a valid AIMMS license, you can request a one-time [Free AIMMS Trial License](http://www.aimms.com/licensing/free-trial) or use a [Free AIMMS Academic License](http://www.aimms.com/free-academic-license).
+If you do not have a valid AIMMS license, you can request a one-time [Free AIMMS Trial License](https://aimms.com/english/developers/licensing/free-licenses/aimmsfreetrial/) or use a [Free AIMMS Academic License](https://aimms.com/english/developers/licensing/free-licenses/aimmsacademiclicense/).
 
 The Trial License is a 30-day unrestricted trial license.
 
